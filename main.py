@@ -20,7 +20,7 @@ app.add_middleware(
 
 # Inisialisasi Groq dengan API Key Anda
 # Direkomendasikan simpan di .env dengan nama GROQ_API_KEY
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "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")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 client = Groq(api_key=GROQ_API_KEY)
 
 @app.post("/transcribe")
