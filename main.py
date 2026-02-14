@@ -15,7 +15,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000", 
-        "https://tahfidz-ai.vercel.app/" # Tambahkan domain Vercel Anda di sini
+        "https://tahfidz-ai.vercel.app" # Tambahkan domain Vercel Anda di sini
     ],
     allow_methods=["*"],
     allow_headers=["*"],
