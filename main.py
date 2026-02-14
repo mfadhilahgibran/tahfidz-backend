@@ -13,7 +13,10 @@ app = FastAPI()
 # Konfigurasi CORS agar Next.js bisa memanggil API ini
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"], # Ganti dengan domain Vercel Anda nanti saat deploy
+    allow_origins=[
+        "http://localhost:3000", 
+        "https://tahfidz-frontend.vercel.app/" # Tambahkan domain Vercel Anda di sini
+    ],
     allow_methods=["*"],
     allow_headers=["*"],
 )
